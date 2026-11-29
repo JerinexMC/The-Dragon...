@@ -1,0 +1,13 @@
+name: DragonBossPlugin
+version: 1.0.0
+main: com.dragonboss.plugin.DragonBossPlugin
+api-version: '1.21'
+commands:
+  dragonboss:
+    description: Spawn or stop the 2500 HP Dragon Boss fight
+    usage: /dragonboss <spawn|stop>
+    permission: dragonboss.admin
+permissions:
+  dragonboss.admin:
+    description: Allows spawning and stopping the dragon boss
+    default: op
